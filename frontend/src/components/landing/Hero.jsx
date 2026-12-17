@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef } from 'react';
+import { Link } from 'react-router-dom';
 import gsap from 'gsap';
 import { CustomEase } from 'gsap/CustomEase';
 import Calligraphy from './Calligraphy';
@@ -230,6 +231,9 @@ export default function Hero() {
         <h1 className="visually-hidden">Baithak — a place for Punjab’s stories</h1>
         <Calligraphy />
         <p className="hero-attribution">A Project by <span>Echo</span></p>
+        <Link className="hero-enter" to="/login">
+          Enter <span lang="pa-Arab" dir="rtl">اندر آؤ</span>
+        </Link>
       </div>
       <div className="hero-foot">
         <p>A place for Punjab’s stories.<br /><span>And the people who carry them.</span></p>

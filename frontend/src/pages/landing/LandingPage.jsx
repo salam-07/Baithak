@@ -3,6 +3,7 @@ import useLandingMotion from '../../components/landing/useLandingMotion';
 import Navbar from '../../components/landing/Navbar';
 import Hero from '../../components/landing/Hero';
 import LandingMusic from '../../components/landing/LandingMusic';
+import Icon from '../../components/ui/Icon';
 import '@fontsource/manrope/400.css';
 import '@fontsource/manrope/600.css';
 import '@fontsource/bodoni-moda/500.css';
@@ -47,6 +48,19 @@ export default function LandingPage() {
             <Punjabi as="h2" className="invitation-script">آؤ، کوئی گل سنائیے۔</Punjabi>
             <p id="invitation-title">There’s always room for one more story.</p>
             <div className="invitation-line" aria-hidden="true" />
+          </div>
+        </section>
+        <section className="landing-echo section-shell" aria-labelledby="echo-title">
+          <h2 id="echo-title">
+            <a href="https://echosocial.site" target="_blank" rel="noreferrer">
+              Echo <Icon name="arrow" />
+            </a>
+          </h2>
+          <div className="paired-copy">
+            <div><p>Baithak is a project by Echo, a social platform where you choose the algorithm that shapes your feed.</p></div>
+            <Punjabi as="div">
+              <p>بیٹھک ایکو دا اک پراجیکٹ اے۔ ایکو اک سماجی پلیٹ فارم اے جتھے تُسی اپنی فیڈ دا الگورتھم آپ چُندے او۔</p>
+            </Punjabi>
           </div>
         </section>
         <section className="experience section-shell" id="the-experience" aria-labelledby="experience-title">
